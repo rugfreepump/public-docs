@@ -400,7 +400,7 @@ Collected from eligible bonding-curve purchases made by buyers.
 
 The platform migration fee is charged upon successful liquidity migration to Raydium CPMM.
 
-The Token Creator Incentive and Raydium Liquidity Pool Creation Fee are separate allocations and should not be confused with the three main platform fee categories.
+The **Token Creator Incentive** and **Raydium Liquidity Pool Creation Fee** are separate allocations and should not be confused with the three main platform fee categories.
 
 ### 6.4 Reward Program
 
