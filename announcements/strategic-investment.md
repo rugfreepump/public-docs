@@ -33,6 +33,8 @@ The participation applies to the amount designated and made available for stakeh
 
 The proposed participation is **perpetual**. It has no scheduled expiration date or fixed participation term and is intended to continue for the life of the relevant RugFreePump platform/business operations, subject to the rights and obligations set out in the final binding agreement.
 
+Distributions under this model are intended to follow a **seven-day distribution cycle**, subject to eligible funds being available and approved for distribution through NetProfitPDA.
+
 RugFreePump is also open to considering a different investment structure where appropriate, which may include equity, a SAFE or other convertible instrument, a token-related instrument, or another mutually acceptable arrangement. The final structure, economics, rights, documentation, and compliance requirements would be determined through due diligence and professional legal advice.
 
 No fixed investment amount or valuation is prescribed in this initial proposal. Prospective investors may evaluate the opportunity and outline the level of capital and strategic involvement they would contribute.
@@ -351,6 +353,8 @@ The participation applies only to the amount designated and made available for s
 
 The proposed participation is **perpetual**, with no scheduled expiration date and no fixed end-of-term date. It is intended to remain in effect for the life of the relevant RugFreePump platform/business operations, including any agreed continuation or successor operating structure. The final agreement will document the precise rights, distribution mechanics, treatment of any restructuring or successor entity, transferability, and legally applicable provisions.
 
+Distributions are intended to be processed on a **seven-day cycle**, based on eligible amounts made available for stakeholder distribution through NetProfitPDA during the relevant cycle. The seven-day cycle describes the intended distribution frequency; it does not guarantee a payment or a fixed distribution amount where no eligible funds are available and approved for distribution.
+
 All agreed terms must be recorded in a legally appropriate, binding agreement following due diligence and professional legal advice.
 
 ### 6.2 Revenue Management Architecture
@@ -451,12 +455,12 @@ The investor group's agreed participation percentage is calculated against that 
 
 **Illustrative examples only:** If 100 SOL is made available for stakeholder distribution through NetProfitPDA, a 5% aggregate investor participation would allocate 5 SOL to the participating investor group for that distribution.
 
-| Amount Made Available Through NetProfitPDA | 1% | 2% | 5% |
-|---:|---:|---:|---:|
-| 100 SOL | 1 SOL | 2 SOL | 5 SOL |
-| 500 SOL | 5 SOL | 10 SOL | 25 SOL |
-| 1,000 SOL | 10 SOL | 20 SOL | 50 SOL |
-| 5,000 SOL | 50 SOL | 100 SOL | 250 SOL |
+| Amount Made Available Through NetProfitPDA | 5% Aggregate Investor Participation |
+|---:|---:|
+| 100 SOL | 5 SOL |
+| 500 SOL | 25 SOL |
+| 1,000 SOL | 50 SOL |
+| 5,000 SOL | 250 SOL |
 
 These examples illustrate the calculation only. They are not revenue forecasts, promises of distributions, or a guarantee that NetProfitPDA will contain funds available for distribution. The 5% participation is the aggregate allocation for the investor group under this model.
 
@@ -464,9 +468,13 @@ These examples illustrate the calculation only. They are not revenue forecasts, 
 
 The proposed NetProfitPDA participation is intended to be a **perpetual arrangement**. It has no scheduled expiration date, sunset date, or predefined number of years. It is intended to continue indefinitely for the life of the relevant RugFreePump platform/business operations and any agreed continuation or successor structure.
 
+Distributions under the proposed model are intended to be processed every **seven days**. At each distribution cycle, the aggregate 5% investor participation is calculated against the eligible amount made available for stakeholder distribution through NetProfitPDA during that cycle. The applicable distribution is processed through the platform's authorized distribution process.
+
+The seven-day cycle is the intended operating frequency, not a guarantee that a payment will be made every seven days or that any particular amount will be distributed. Actual distributions depend on eligible funds being available and approved for stakeholder distribution through NetProfitPDA.
+
 Perpetual participation does not mean that distributions are guaranteed or that payments are due when no eligible amount is made available through NetProfitPDA. An investor receives the agreed percentage only when an eligible stakeholder distribution is actually allocated and made available through that account, in accordance with the protocol's revenue-allocation process and the final agreement.
 
-The existing platform includes revenue operations and stakeholder-management functionality. The binding investor agreement would specify how participation is recorded, calculated, approved, and paid; the distribution schedule and reporting; wallet or payment details; verification procedures; treatment of expenses and reserves; and the handling of any restructuring, successor operation, or permitted transfer. It should not introduce an automatic expiry of the participation.
+The existing platform includes revenue operations and stakeholder-management functionality. The binding investor agreement would specify how participation is recorded, calculated, approved, and paid; the seven-day distribution schedule and reporting; wallet or payment details; verification procedures; treatment of expenses and reserves; and the handling of any restructuring, successor operation, or permitted transfer. It should not introduce an automatic expiry of the participation.
 
 The proposed model is a commercial proposal, not a completed legal investment instrument or a conclusion that the arrangement is exempt from securities, financial-services, tax, or other regulatory requirements. Its legal classification, perpetual duration, enforceability, and implementation must be assessed by qualified counsel in the relevant jurisdictions before any offer or acceptance.
 
@@ -699,7 +707,7 @@ The next stage is to build on that foundation through independent security revie
 
 The founder is seeking more than a financial backer. The objective is to find a strategic partner that can contribute capital, experience, professional guidance, operational support, industry relationships, and access to resources that can help turn the existing product into a sustainable business.
 
-The proposed investor return model is **5% aggregate perpetual participation** in eligible stakeholder distributions made available through NetProfitPDA. This is the combined allocation for investors participating under the model, not a percentage for each investor. The participation has no scheduled expiration date and is intended to continue for the life of the relevant platform/business operations, subject to the final binding agreement.
+The proposed investor return model is **5% aggregate perpetual participation** in eligible stakeholder distributions made available through NetProfitPDA. This is the combined allocation for investors participating under the model, not a percentage for each investor. The participation has no scheduled expiration date and is intended to continue for the life of the relevant platform/business operations, subject to the final binding agreement. Distributions are intended to follow a seven-day cycle, subject to eligible funds being available and approved for distribution.
 
 RugFreePump is also open to mutually agreed arrangements for milestone-based funding, direct payment to approved service providers, agreed treasury controls, and transparent operating budgets.
 
