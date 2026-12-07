@@ -723,8 +723,6 @@ The founder is exploring strategic opportunities with multiple organizations and
 **Investor & Collaboration Enquiries:** collabs@rugfreepump.com  
 **Direct Founder Contact:** https://t.me/RFPfounder
 
-**RugFreePump — Build Together. Not Against Each Other.**
-
 ---
 
 ## Appendix A — RugFreePump Platform Technical File Structure
