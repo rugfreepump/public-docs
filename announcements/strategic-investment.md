@@ -380,23 +380,23 @@ The current documented fee configuration is:
 
 | Fee / Allocation | Current Documented Value | Authorized Range |
 |---|---:|---:|
-| Escrow Creation Fee | $5.00 | $0–$10 |
-| Bonding-Curve Buy Fee | 1.00% | 0.50%–1.00% |
-| Successful Liquidity Migration Fee | 3.00% | 2.00%–3.00% |
+| Bonding Curve Escrow Creation Fee | $5.00 | $0–$10 |
+| Buy Fee | 1.00% | 0.50%–1.00% |
+| Bonding Curve Escrow Completed Fee | 3.00% | 2.00%–3.00% |
 | Token Creator Incentive | 1.00% | 0.10%–1.00% |
 | Raydium Liquidity Pool Creation Fee | 0.30 SOL | 0.25–1.00 SOL |
 
 The main platform revenue activities are:
 
-**Escrow Creation Fee**
+**Bonding Curve Escrow Creation Fee**
 
 Charged when a creator establishes a bonding-curve fundraising campaign.
 
-**Bonding-Curve Buy Fee**
+**Buy Fee**
 
 Collected from eligible bonding-curve purchases made by buyers.
 
-**Successful Liquidity Migration Fee**
+**Bonding Curve Escrow Completed Fee**
 
 The platform migration fee is charged upon successful liquidity migration to Raydium CPMM.
 
@@ -416,9 +416,9 @@ The Reward Program receives **10% of reward-eligible platform revenue**, allocat
 
 The documented eligible revenue categories are:
 
-- Bonding-curve escrow creation fees.
-- Bonding-curve buy fees.
-- Successful liquidity migration fees.
+- Bonding Curve Escrow Creation Fee.
+- Buy fees.
+- Bonding Curve Escrow Completed Fee.
 
 The Token Creator Incentive and Raydium Liquidity Pool Creation Fee are excluded.
 
