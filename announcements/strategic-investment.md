@@ -1,13 +1,13 @@
 # RUGFREEPUMP
 
-## Strategic Investment & Participation Proposal
+## Strategic Investment & Partnership Proposal
 
 ### Mainnet Launch, Market Entry & Ecosystem Growth
 
 **Platform:** Solana  
-**Project website:** https://rugfreepump.com  
-**Technical documentation:** https://docs.rugfreepump.com  
-**Proposal status:** Discussion document for prospective strategic investors and partners
+**Project Website:** [https://rugfreepump.com](https://rugfreepump.com)  
+**Technical Documentation:** [https://docs.rugfreepump.com](https://docs.rugfreepump.com)  
+**Proposal Status:** Investment proposal for prospective strategic investors and partners
 
 ---
 
@@ -21,23 +21,27 @@ RugFreePump supports two token distribution models: Token Unlocked (TU) and Toke
 
 The core platform has been independently developed by its founder over approximately 19 months. This work includes the Solana on-chain program, frontend application, backend infrastructure, administrative dashboard, revenue operations tooling, and extensive public technical documentation. The on-chain program has been deployed and tested on Solana Devnet.
 
-RugFreePump is now seeking a strategic investment and operating partnership to support its next stage: independent security review and remediation, company and legal establishment, production Mainnet preparation and deployment, market entry, creator and buyer acquisition, partnerships, and the development of the operational capabilities required to grow the platform.
+RugFreePump is now seeking strategic investment and an operating partnership to support its next stage: independent security review and remediation, company formation and legal establishment, production Mainnet preparation and deployment, market entry, creator and buyer acquisition, partnerships, and the development of the operational capabilities required to grow the platform.
 
-The objective is not simply to obtain funding. RugFreePump is looking for an organization that can combine financial resources with relevant experience, strategic guidance, professional support, industry relationships, and practical assistance in building a sustainable business around an existing technical foundation.
+The objective is not simply to obtain funding. RugFreePump is looking for a strategic partner that can combine financial resources with relevant experience, strategic guidance, professional support, industry relationships, and practical assistance in scaling the existing business.
 
-### Proposed participation approach
+### Proposed Investment
 
-The founder's proposed return model is **5% participation** in eligible stakeholder distributions made available through **NetProfitPDA**.
+RugFreePump is seeking **$200,000 in strategic seed funding**, with a proposed **$4 million post-money valuation cap**, targeting approximately **5% ownership upon SAFE conversion**, subject to the final SAFE terms and capitalization definition.
 
-The participation applies to the amount designated and made available for stakeholder distribution through NetProfitPDA, not to gross platform revenue, total fundraising volume, or all funds received by the protocol.
+The preferred investment structure is a **SAFE (Simple Agreement for Future Equity) paired with a pro-rata Token Side Letter**.
 
-The proposed participation is **perpetual**. It has no scheduled expiration date or fixed participation term and is intended to continue for the life of the relevant RugFreePump platform/business operations, subject to the rights and obligations set out in the final binding agreement.
+The proposed token arrangement would provide the investor with a corresponding proportional allocation if RugFreePump launches its own native token in the future. The intended 1:1 relationship would align the investor's token allocation percentage with the ownership percentage established through the SAFE, subject to the agreed token-allocation framework and definitive documentation.
 
-Distributions under this model are intended to follow a **seven-day distribution cycle**, subject to eligible funds being available and approved for distribution through NetProfitPDA.
+RugFreePump does not currently have a launched native token, and no future token launch is being promised. Any future launch and associated investor allocation would be subject to the relevant agreed arrangements.
 
-RugFreePump is also open to considering a different investment structure where appropriate, which may include equity, a SAFE or other convertible instrument, a token-related instrument, or another mutually acceptable arrangement. The final structure, economics, rights, documentation, and compliance requirements would be determined through due diligence and professional legal advice.
+The company is intended to be established in the British Virgin Islands (BVI), subject to appropriate legal, tax, and corporate advice. Initial incorporation and registration expenses may be paid before completion of the investment and credited against, then deducted from, the agreed investment amount.
 
-No fixed investment amount or valuation is prescribed in this initial proposal. Prospective investors may evaluate the opportunity and outline the level of capital and strategic involvement they would contribute.
+The proposed SAFE and token arrangement provides a starting point for discussion. RugFreePump welcomes prospective investors to present their preferred terms, investment arrangements, and strategic partnership proposals for consideration.
+
+In addition to capital, RugFreePump is seeking a strategic partner that can contribute practical support in areas such as security auditing, company establishment, go-to-market execution, marketing, ecosystem relationships, business development, and operational development.
+
+A potential subsequent growth financing may be considered after Mainnet launch and measurable platform traction. This would be a separate financing decision, assessed against the company's progress and circumstances at that time. It is not part of the current investment proposal.
 
 ---
 
@@ -56,11 +60,11 @@ RugFreePump is designed around a structured token fundraising lifecycle:
 
 The protocol's public documentation describes the campaign lifecycle, token distribution models, creator and buyer processes, developer integration, and platform functionality.
 
-**Official Technical Documentation:** https://docs.rugfreepump.com
+**Official Technical Documentation:** [https://docs.rugfreepump.com](https://docs.rugfreepump.com)
 
 ### 2.2 Fundraising Model and Design Approach
 
-RugFreePump uses a bonding-curve purchase process as part of a structured fundraising campaign. During an active fundraising campaign, buyers purchase tokens through the curve; the campaign is not designed as a continuous buy-and-sell bonding-curve market. The protocol's sale lifecycle, campaign outcomes, withdrawal conditions, and migration process are described in the official technical documentation.
+RugFreePump uses a bonding-curve purchase process as part of a structured fundraising campaign. During an active fundraising campaign, buyers purchase tokens through the curve; the campaign is not designed as a continuous buy-and-sell bonding-curve market.
 
 The platform's design objective is to emphasize coordinated fundraising toward a defined campaign outcome rather than the adversarial dynamics commonly associated with rapid speculative launch trading.
 
@@ -103,7 +107,7 @@ The public documentation includes a Proof of Execution section with documented e
 
 The platform therefore has an existing technical foundation. The proposed investment is intended to support the transition from its current development and Devnet-tested stage into independently reviewed, legally structured, production Mainnet operation and market entry.
 
-**Current documented milestone:** Devnet deployment and testing completed; independent audit, remediation, production Mainnet preparation, and Mainnet deployment remain next-stage work.
+**Current documented milestone:** Devnet deployment and testing completed. Independent audit, remediation, production Mainnet preparation, and Mainnet deployment remain next-stage work.
 
 ### 2.4 Existing Platform Infrastructure
 
@@ -128,13 +132,15 @@ These features provide a foundation for expanding the platform as creator and bu
 
 RugFreePump is seeking a partner capable of supporting the transition from an independently built product into a professionally established and growing business.
 
-The founder brings the existing product, its technical implementation, product knowledge, and continued technical leadership. The strategic partner would ideally contribute capital, relevant institutional experience, professional resources, and practical assistance in areas that are important to the next stage of the business.
+The founder brings the existing product, its technical implementation, product knowledge, and continued technical leadership. The strategic partner would ideally contribute capital, relevant institutional experience, professional resources, and practical assistance in areas important to the next stage of the business.
+
+The platform already has an established product direction and an initial market-entry and growth approach. The intention is to work with an experienced partner who can strengthen that direction, contribute additional expertise, improve execution, and accelerate growth through relevant relationships and resources.
 
 The areas of support being explored include the following.
 
 ### 3.1 Financial Investment
 
-Capital to fund mutually agreed next-stage activities, which may include:
+The proposed initial investment of **$200,000** is intended to support mutually agreed next-stage activities, which may include:
 
 - Independent smart-contract and platform security audits.
 - Remediation of audit findings and security improvements.
@@ -148,14 +154,14 @@ Capital to fund mutually agreed next-stage activities, which may include:
 - Business development, partnerships, and ecosystem expansion.
 - Reasonable founder compensation and essential operating costs under an agreed operating budget.
 
-The amount and timing of investment should be determined after the prospective partner has reviewed the platform, assessed the required work, and discussed an appropriate operating plan with the founder.
+A detailed deployment plan and budget can be developed jointly with the selected partner.
 
 ### 3.2 Strategic and Operational Guidance
 
 Practical guidance and support in areas such as:
 
 - Business strategy and operating model.
-- Go-to-market planning.
+- Go-to-market planning and execution.
 - Market positioning and customer acquisition.
 - Fundraising and investor relations.
 - Financial planning, budgeting, and reporting.
@@ -170,7 +176,7 @@ Support may include:
 
 - Introductions to relevant Solana ecosystem participants.
 - Access to creator, buyer, and project communities.
-- Marketing strategy and campaign execution.
+- Marketing strategy refinement and campaign execution.
 - KOL, caller, streamer, and content-creator relationships.
 - Public relations and media exposure.
 - Community-building experience.
@@ -216,21 +222,21 @@ The platform has technical documentation and Devnet execution evidence. These ma
 
 ### 4.2 Company Formation and Legal Structure
 
-Work with suitable legal and corporate advisers to determine an appropriate company structure and jurisdiction.
+Establish an appropriate legal and corporate structure with suitable professional advisers. The founder's current intention is to establish the company in the British Virgin Islands (BVI), subject to professional assessment.
 
 This work may include:
 
-- Jurisdiction and entity-structure assessment.
 - Company incorporation and registration.
+- Corporate structure and share-capital arrangements.
 - Founder and company arrangements.
 - Intellectual-property ownership and assignment arrangements.
-- Investment documentation.
-- Shareholder or participation agreements, as applicable.
+- Investment documentation and shareholder agreements.
+- Shareholder rights and corporate governance arrangements.
 - Commercial terms and service-provider agreements.
 - Regulatory and compliance assessment relevant to the chosen business and investment structure.
 - Tax and accounting setup.
 
-The appropriate structure should be selected with professional advice and in consideration of the business's target markets, investor requirements, intellectual property, operational needs, and applicable law.
+The final structure should be selected with professional advice and in consideration of the business's target markets, investor requirements, intellectual property, operational needs, and applicable law.
 
 ### 4.3 Mainnet Production Preparation and Deployment
 
@@ -264,12 +270,14 @@ Build an appropriate operating capability as the business develops. Depending on
 
 The initial operating structure should be practical and proportionate to the platform's stage. Roles may be full-time, part-time, contractual, or provided through specialist firms.
 
-### 4.5 Market Entry and Growth
+### 4.5 Market Entry and Growth Execution
 
-Develop and execute a measurable market-entry plan focused on attracting both sides of the platform:
+RugFreePump has an initial market-entry and growth direction focused on attracting both sides of the platform:
 
 - Token creators who need a structured fundraising environment.
 - Buyers who want to discover and participate in fundraising campaigns.
+
+The next stage will involve refining and executing this approach with the benefit of the strategic partner's experience, network, and resources.
 
 Potential activities include creator onboarding, campaign-launch support, educational demonstrations, community activation, targeted advertising, content distribution, KOL and streamer collaborations, public relations, ecosystem outreach, and strategic partnerships.
 
@@ -279,7 +287,7 @@ Progress should be assessed through agreed indicators such as creators contacted
 
 ## 5. Funding Deployment, Budgeting and Oversight
 
-No fixed funding target or predetermined allocation is set in this proposal. Instead, the required investment will be defined jointly after the prospective partner has reviewed the platform and discussed the next-stage work with the founder.
+The proposed initial investment is **$200,000**. Its deployment should be planned jointly with the selected partner, based on the platform's next-stage requirements and agreed priorities.
 
 ### 5.1 Potential Uses of Investment
 
@@ -310,20 +318,22 @@ A detailed budget can be prepared jointly with the selected partner. It should i
 
 Budgets may be updated by mutual agreement as audit findings, legal advice, provider quotations, market conditions, and operating priorities become clearer.
 
+The proposal does not prescribe fixed amounts for each workstream at this stage. This allows the parties to prioritize actual requirements and obtain appropriate quotations before committing expenditure.
+
 ### 5.3 Flexible and Transparent Funding Arrangements
 
 RugFreePump is open to different funding and expenditure arrangements that provide appropriate transparency and safeguards for both parties.
 
 Possible arrangements include:
 
-- Investment proceeds transferred to an agreed company or project treasury after the legal structure is established.
+- Investment proceeds transferred to an agreed company account after the legal structure is established.
 - Direct payment by the investor or agreed funding vehicle to approved audit firms, lawyers, contractors, and other service providers.
 - Milestone-based funding tranches.
 - An agreed operating account with defined authorization and reporting procedures.
 - A multisignature treasury arrangement once the appropriate entity, signatories, and custody framework are established.
 - A combination of these methods.
 
-The founder does not require the investment to be transferred as a single unrestricted personal payment. A structured arrangement involving direct vendor payments, agreed custody, and milestone-based releases is acceptable, provided it is practical and mutually agreed.
+The exact payment arrangements, approvals, and reporting procedures should be agreed in writing before expenditure is incurred.
 
 ### 5.4 Spending Authority and Reporting
 
@@ -343,21 +353,147 @@ The intention is to establish transparent financial discipline without creating 
 
 ---
 
-## 6. Preferred Investor Participation Model: NetProfitPDA
+## 6. Proposed Investment Structure and Future Financing
 
-### 6.1 Overview and Proposed Participation
+### 6.1 Initial Investment Terms
 
-The founder's proposed return model is **5% participation** in eligible stakeholder distributions made available through **NetProfitPDA**.
+The proposed initial investment is:
 
-The participation applies only to the amount designated and made available for stakeholder distribution through NetProfitPDA. It is not a percentage of gross platform revenue, total fundraising volume, or every SOL received by the protocol.
+| Item | Proposed Structure |
+|---|---|
+| Target investment | **$200,000** |
+| Proposed post-money valuation cap | **$4,000,000** |
+| Indicative ownership at the cap | **Approximately 5% upon SAFE conversion** |
+| Preferred instrument | **SAFE + Pro-Rata Token Side Letter** |
+| Target jurisdiction | **British Virgin Islands (BVI)**, subject to professional advice |
 
-The proposed participation is **perpetual**, with no scheduled expiration date and no fixed end-of-term date. It is intended to remain in effect for the life of the relevant RugFreePump platform/business operations, including any agreed continuation or successor operating structure. The final agreement will document the precise rights, distribution mechanics, treatment of any restructuring or successor entity, transferability, and legally applicable provisions.
+The proposed valuation cap and indicative ownership are intended as the starting point for the SAFE arrangement. The actual conversion calculation will be governed by the final SAFE terms, including its capitalization definition and any applicable discount or other conversion provisions.
 
-Distributions are intended to be processed on a **seven-day cycle**, based on eligible amounts made available for stakeholder distribution through NetProfitPDA during the relevant cycle. The seven-day cycle describes the intended distribution frequency; it does not guarantee a payment or a fixed distribution amount where no eligible funds are available and approved for distribution.
+The company has not yet been incorporated. The legal entity, corporate structure, and relevant investment documentation will therefore need to be established as part of the investment process.
 
-All agreed terms must be recorded in a legally appropriate, binding agreement following due diligence and professional legal advice.
+### 6.2 SAFE and Future Token Allocation
 
-### 6.2 Revenue Management Architecture
+RugFreePump's preferred starting structure is a SAFE paired with a pro-rata Token Side Letter.
+
+A SAFE provides a framework for an investment that converts into equity under the conditions and mechanics defined in the agreement. The final SAFE should clearly establish the investment amount, valuation cap, conversion mechanics, capitalization definition, and any other agreed investor rights.
+
+In addition, RugFreePump is open to a **1:1 proportional future-token allocation** if the platform launches its own native token in the future.
+
+The intended arrangement is for the investor's percentage allocation from the agreed token allocation pool to correspond to the investor's ownership percentage established through the SAFE conversion. For example, if the SAFE converts into an ownership position of 5%, the corresponding token side letter would provide a 5% allocation of the agreed eligible token pool, subject to the final token-allocation terms.
+
+RugFreePump does not currently have a native token. A future token launch is optional and is not promised or guaranteed. If a native token is introduced, the token allocation, eligible supply or pool, calculation method, vesting, lock-up, transfer restrictions, and other relevant terms would be set out in the agreed Token Side Letter or Token Warrant.
+
+The intention is to provide a clear framework that recognizes the investor's early support while allowing the platform to determine its future token strategy based on its growth, ecosystem requirements, and business circumstances.
+
+### 6.3 Company Formation and Closing Expense Credit
+
+RugFreePump intends to incorporate in the **British Virgin Islands (BVI)** as part of the investment and company-establishment process.
+
+To keep the setup straightforward, initial incorporation and legal registration fees may be paid directly to the registered corporate service provider or funded as an initial formation tranche.
+
+Any agreed formation expenses covered before the main investment transfer will be **credited dollar-for-dollar toward—and deducted from—the $200,000 investment total**. They will not automatically be treated as additional funding on top of the agreed investment.
+
+The provider, scope of work, amount, payment method, and crediting arrangement should be agreed with the investor before the expense is incurred.
+
+### 6.4 Shareholding, Future Issuance and Dilution
+
+Following incorporation and SAFE conversion, the company's share structure and capitalization will need to support its initial investment and potential future financing.
+
+The definitive corporate documents and investment agreements should clearly address:
+
+- Authorized and issued share capital.
+- Share classes and associated rights.
+- Share issuance and subdivision procedures.
+- Shareholder voting and information rights.
+- Pre-emptive rights, if agreed.
+- Any applicable anti-dilution protections.
+- Share transfer restrictions.
+- Approval requirements for significant corporate actions.
+- The treatment of future financing and convertible instruments.
+
+Future share issuances may dilute existing shareholders' ownership percentages. Any applicable investor protections and participation rights in future issuances will be governed by the company's constitutional documents and the relevant agreements.
+
+A proportional subdivision of existing shares, by itself, does not change the ownership percentages of shareholders.
+
+### 6.5 Potential Future Growth Financing
+
+Following Mainnet launch and the achievement of meaningful platform milestones, RugFreePump may consider a subsequent growth financing to accelerate market expansion, team development, partnerships, and ecosystem growth.
+
+As an initial planning scenario, the founder may consider a further investment of approximately **$800,000 for an additional 5% equity**, subject to the company's progress, valuation, capitalization, market conditions, investor interest, and separate negotiations at that time.
+
+This is a potential future financing strategy, not part of the current investment offer, not a commitment to raise additional capital, and not a guarantee of any future valuation or investment terms.
+
+The timing and structure of any subsequent financing will be determined based on the platform's actual performance and business requirements.
+
+### 6.6 Definitive Investment Documentation
+
+The final investment structure will be documented through appropriate corporate and investment agreements.
+
+These documents are expected to address the agreed investment amount, SAFE terms, valuation cap, conversion mechanics, capitalization definition, investor rights, governance, information rights, transfer restrictions, future financing, dilution provisions, and other agreed terms.
+
+The Token Side Letter or Token Warrant, if agreed, will separately define the future-token allocation framework and its applicable conditions.
+
+The proposed investment remains subject to mutual agreement, completion of appropriate due diligence, company incorporation, and execution of definitive documentation.
+
+---
+
+## 7. Product Integrity and Development Collaboration
+
+RugFreePump's core protocol, fundraising lifecycle, and fundamental business model have been independently designed and implemented. They are not being presented as an unfinished concept for unrestricted redesign.
+
+The founder is open to reasonable and commercially useful improvements, including:
+
+- Security recommendations and audit-driven remediation.
+- Technical enhancements that improve reliability, usability, or scalability.
+- Infrastructure and monitoring improvements.
+- Integrations and ecosystem compatibility.
+- Operational and administrative improvements.
+- User-experience enhancements.
+- Additional tools and capabilities that complement the platform.
+- Product changes that are discussed, evaluated, and mutually agreed.
+
+Any proposed material change to the core protocol or fundamental business model should be assessed carefully with regard to its technical implications, user impact, security, economics, and consistency with the platform's objectives.
+
+The aim is to combine the existing product foundation with the strategic partner's experience and resources—not to discard the work already completed.
+
+---
+
+## 8. Administration, Security and Governance
+
+### 8.1 Current Administration
+
+RugFreePump is currently operated by its founder.
+
+The platform's documented administrative model includes centralized administrative and program-upgrade authority. The on-chain program is upgradeable, and critical administrative operations currently operate under a single-authority model.
+
+The administrative system supports protocol configuration, fee settings, maintenance operations, revenue operations, and stakeholder records.
+
+This current arrangement is disclosed as part of the platform's technical and operational due diligence.
+
+### 8.2 Security and Governance Improvements
+
+As part of the next stage, RugFreePump expects to work with qualified security and operational advisers to assess and improve its controls.
+
+Potential improvements may include:
+
+- Multisignature authorization for sensitive operations.
+- Additional oversight of significant fund movements.
+- Defined treasury authorization procedures.
+- Improved administrative reporting.
+- Incident-response and key-management procedures.
+- Independent technical reviews.
+- Additional security and infrastructure improvements.
+- Appropriate separation of duties as the team grows.
+
+The exact controls, signatories, and governance arrangements should be determined through the audit, company setup, and investor discussions.
+
+Investor rights and company governance arrangements will be determined by the agreed investment structure, relevant corporate documents, and definitive investment agreements.
+
+---
+
+## 9. Revenue Model and Reward Program
+
+### 9.1 Revenue Management Architecture
 
 RugFreePump uses designated program-derived accounts to organize platform revenue and its intended allocations.
 
@@ -370,11 +506,11 @@ RugFreePump uses designated program-derived accounts to organize platform revenu
 | GovernmentTaxPDA | Government tax allocation |
 | PlatformExpensesPDA | Operational and infrastructure expenses |
 | PayrollsBonusesPDA | Payroll and contributor bonus allocations |
-| NetProfitPDA | Stakeholder distribution pool |
+| NetProfitPDA | Stakeholder distribution pool under the platform's revenue architecture |
 
-This structure separates platform revenue into designated accounts according to their intended purposes.
+This structure separates platform revenue into designated accounts according to their intended purposes. The revenue operations infrastructure is part of the existing platform functionality and is demonstrated in the supporting administrative recording.
 
-### 6.3 Protocol Fee Structure
+### 9.2 Protocol Fee Structure
 
 The current documented fee configuration is:
 
@@ -400,9 +536,11 @@ Collected from eligible bonding-curve purchases made by buyers.
 
 The platform migration fee is charged upon successful liquidity migration to Raydium CPMM.
 
-The **Token Creator Incentive** and **Raydium Liquidity Pool Creation Fee** are separate allocations and should not be confused with the three main platform fee categories.
+The Token Creator Incentive and Raydium Liquidity Pool Creation Fee are separate allocations and should not be confused with the three main platform fee categories.
 
-### 6.4 Reward Program
+These figures describe the current documented fee configuration and may be subject to authorized platform configuration and future business decisions.
+
+### 9.3 Reward Program
 
 RugFreePump includes a Reward Program designed to encourage buyer and creator participation.
 
@@ -436,139 +574,17 @@ At the end of each 28-day period, the platform creates a reward snapshot contain
 
 The number of qualifying participants can be configured before a reward period begins, taking account of prior-period activity and revenue. Rewards are subject to the program's qualification rules and available eligible funds; they are not guaranteed returns.
 
-The Reward Program is separate from investor or stakeholder distributions through NetProfitPDA.
-
-### 6.5 How NetProfitPDA Participation Is Calculated
-
-After the Reward Program and other applicable allocations are accounted for, the remaining eligible platform revenue is managed through the platform's revenue distribution structure.
-
-The relevant operational allocation accounts include:
-
-- TreasuryPDA.
-- GovernmentTaxPDA.
-- PlatformExpensesPDA.
-- PayrollsBonusesPDA.
-
-The amount designated and made available for stakeholder distributions is directed to NetProfitPDA.
-
-The agreed 5% participation is calculated against that amount.
-
-**Illustrative examples only:** If 100 SOL is made available for stakeholder distribution through NetProfitPDA, a 5% participation would allocate 5 SOL for that distribution.
-
-| Amount Made Available Through NetProfitPDA | 5% Participation |
-|---:|---:|
-| 100 SOL | 5 SOL |
-| 500 SOL | 25 SOL |
-| 1,000 SOL | 50 SOL |
-| 5,000 SOL | 250 SOL |
-
-These examples illustrate the calculation only. They are not revenue forecasts, promises of distributions, or a guarantee that NetProfitPDA will contain funds available for distribution.
-
-### 6.6 Perpetual Term, Distribution Mechanics and Legal Documentation
-
-The proposed NetProfitPDA participation is intended to be a **perpetual arrangement**. It has no scheduled expiration date, sunset date, or predefined number of years. It is intended to continue indefinitely for the life of the relevant RugFreePump platform/business operations and any agreed continuation or successor structure.
-
-Distributions under the proposed model are intended to be processed every **seven days**. At each distribution cycle, the 5% participation is calculated against the eligible amount made available for stakeholder distribution through NetProfitPDA during that cycle. The applicable distribution is processed through the platform's authorized distribution process.
-
-The seven-day cycle is the intended operating frequency, not a guarantee that a payment will be made every seven days or that any particular amount will be distributed. Actual distributions depend on eligible funds being available and approved for stakeholder distribution through NetProfitPDA.
-
-Perpetual participation does not mean that distributions are guaranteed or that payments are due when no eligible amount is made available through NetProfitPDA. The agreed percentage applies only when an eligible stakeholder distribution is actually allocated and made available through that account, in accordance with the protocol's revenue-allocation process and the final agreement.
-
-The existing platform includes revenue operations and stakeholder-management functionality. The binding investor agreement would specify how participation is recorded, calculated, approved, and paid; the seven-day distribution schedule and reporting; wallet or payment details; verification procedures; treatment of expenses and reserves; and the handling of any restructuring, successor operation, or permitted transfer. It should not introduce an automatic expiry of the participation.
-
-The proposed model is a commercial proposal, not a completed legal investment instrument or a conclusion that the arrangement is exempt from securities, financial-services, tax, or other regulatory requirements. Its legal classification, perpetual duration, enforceability, and implementation must be assessed by qualified counsel in the relevant jurisdictions before any offer or acceptance.
-
-### 6.7 Alternative Investment Structures
-
-RugFreePump recognizes that different investors and institutions have different investment mandates and preferred instruments.
-
-Accordingly, the founder is open to discussing alternatives, which may include:
-
-- NetProfitPDA-linked participation.
-- Equity investment following appropriate company formation.
-- A SAFE or other convertible instrument.
-- A token-related instrument or rights arrangement, if legally and commercially appropriate.
-- A combination of investment and strategic-participation arrangements.
-- Another mutually acceptable structure proposed by the investor.
-
-The parties should evaluate the complete economics and rights of any proposed structure, including ownership, conversion, dilution, governance, information rights, transfer restrictions, distribution rights, and future financing implications, as applicable.
-
-No equity, governance, repayment, dividend, token, or revenue rights should be assumed unless they are expressly included in the final signed agreements.
+The Reward Program is a platform feature intended to support user acquisition and retention. It is separate from the company's investment arrangements and any future token allocation.
 
 ---
 
-## 7. Product Integrity and Development Collaboration
-
-RugFreePump is seeking strategic support to strengthen, secure, operate, and grow the existing platform.
-
-The core protocol, fundraising lifecycle, and fundamental business model have been independently designed and implemented. They are not being presented as an unfinished concept for unrestricted redesign.
-
-The founder is open to reasonable and commercially useful improvements, including:
-
-- Security recommendations and audit-driven remediation.
-- Technical enhancements that improve reliability, usability, or scalability.
-- Infrastructure and monitoring improvements.
-- Integrations and ecosystem compatibility.
-- Operational and administrative improvements.
-- User-experience enhancements.
-- Additional tools and capabilities that complement the platform.
-- Product changes that are discussed, evaluated, and mutually agreed.
-
-Any proposed material change to the core protocol or fundamental business model should be assessed carefully with regard to its technical implications, user impact, security, economics, and consistency with the platform's objectives.
-
-The aim is to combine the existing product foundation with the strategic partner's experience and resources—not to discard the work already completed.
-
----
-
-## 8. Administration, Security and Governance
-
-### 8.1 Current Administration
-
-RugFreePump is currently operated by its founder.
-
-The platform's documented administrative model includes centralized administrative and program-upgrade authority. The on-chain program is upgradeable, and critical administrative operations currently operate under a single-authority model.
-
-The administrative system supports protocol configuration, fee settings, maintenance operations, revenue operations, and stakeholder records.
-
-This current arrangement is disclosed as part of the platform's technical and operational due diligence.
-
-### 8.2 Stakeholder Management
-
-The authorized administrator manages stakeholder records associated with NetProfitPDA. The existing administrative functionality includes operations such as:
-
-- Adding participants.
-- Recording participation percentages.
-- Updating stakeholder wallet details.
-- Replacing a wallet when required.
-- Updating records following a verified participation transfer.
-- Processing applicable stakeholder distribution operations.
-
-The final investor documentation and any corresponding platform configuration should be reviewed to ensure that investor rights and operational records are consistent.
-
-### 8.3 Security and Governance Improvements
-
-As part of the next stage, RugFreePump expects to work with qualified security and operational advisers to assess and improve its controls.
-
-Potential improvements may include:
-
-- Multisignature authorization for sensitive operations.
-- Additional oversight of significant fund movements.
-- Defined treasury authorization procedures.
-- Improved administrative reporting.
-- Incident-response and key-management procedures.
-- Independent technical reviews.
-- Additional security and infrastructure improvements.
-- Appropriate separation of duties as the team grows.
-
-The exact controls, signatories, and governance arrangements should be determined through the audit, company setup, and investor discussions. Financial participation does not automatically confer administrative authority or governance rights; those rights must be separately agreed and documented.
-
----
-
-## 9. Growth Strategy and Market Opportunity
+## 10. Growth Strategy and Market Opportunity
 
 RugFreePump's growth depends on attracting and retaining two essential groups: token creators and token buyers.
 
-### 9.1 Token Creators
+The platform has an initial market-entry direction and a defined understanding of the audiences it intends to reach. The next stage is to strengthen and execute this approach with additional resources, experienced guidance, ecosystem relationships, and measurable operating processes.
+
+### 10.1 Token Creators
 
 The platform aims to attract projects and individuals looking for a structured way to raise funds through Solana-based token launches.
 
@@ -585,7 +601,7 @@ RugFreePump offers creators:
 
 The initial creator-acquisition effort will focus on introducing these features to suitable Solana projects and communities.
 
-### 9.2 Token Buyers
+### 10.2 Token Buyers
 
 Buyers can discover fundraising campaigns and participate in projects through the platform's bonding-curve process.
 
@@ -593,7 +609,7 @@ The Reward Program creates an additional participation incentive for qualifying 
 
 The objective is to build a platform where creators have a structured fundraising environment and buyers have a clear process for discovering and participating in campaigns.
 
-### 9.3 Initial Market Entry
+### 10.3 Initial Market Entry
 
 The first growth phase is expected to focus on:
 
@@ -606,7 +622,9 @@ The first growth phase is expected to focus on:
 7. Building a recognizable RugFreePump community.
 8. Establishing ecosystem relationships and relevant launch-platform visibility.
 
-### 9.4 Long-Term Growth
+Potential execution channels include targeted outreach, creator partnerships, KOL collaborations, community campaigns, educational content, public relations, and ecosystem partnerships.
+
+### 10.4 Long-Term Growth
 
 As the number of creators, buyers, and successful campaigns increases, RugFreePump has the opportunity to expand its ecosystem and develop a larger base of recurring platform activity.
 
@@ -616,40 +634,40 @@ Achieving this objective will depend on product reliability, security, user trus
 
 ---
 
-## 10. Due Diligence and Demonstration Materials
+## 11. Due Diligence and Demonstration Materials
 
 RugFreePump provides public technical documentation and demonstration recordings to help prospective investors understand the platform's functionality and administrative infrastructure.
 
-### 10.1 Administrative Demonstration Videos
+### 11.1 Administrative Demonstration Videos
 
 The following recordings cover separate areas of the administrative dashboard.
 
-**Video 1 — Non-Revenue Operations**
+**Video 1 — Non-Revenue Administrative Operations**
 
 Demonstrates selected administrative tools and operations outside the Revenue Operations section.
 
-[Watch Non-Revenue Operations Demonstration](https://drive.google.com/file/d/1JwQxUTBZMA4aY1JT7L1-L61VHVRmYdEh/view?usp=sharing)
+[Watch Non-Revenue Administrative Operations Demonstration](https://drive.google.com/file/d/1JwQxUTBZMA4aY1JT7L1-C1VHVRmYdEh/view?usp=sharing)
 
 **Video 2 — Revenue Operations**
 
-Demonstrates the Revenue Operations section, including workflows beginning with the withdrawal of SOL from PlatformFeeVaultPDA and continuing through the revenue-allocation accounts to NetProfitPDA.
+Demonstrates the Revenue Operations section, including the withdrawal of SOL from PlatformFeeVaultPDA, the allocation and management of funds through PlatformPaymentsPDA and the designated allocation accounts, and the withdrawal process from NetProfitPDA.
 
 [Watch Revenue Operations Demonstration](https://drive.google.com/file/d/1yNPsLlNTy0YQTJ1d056WKhvGj4X219TD/view?usp=sharing)
 
 These are silent screen recordings. Selected actions are executed where their required conditions are available. Tools that are only displayed are not presented as completed transactions.
 
-### 10.2 Official Resources
+### 11.2 Official Resources
 
-**Official Website:** https://rugfreepump.com  
-**Official Technical Documentation:** https://docs.rugfreepump.com
+**Official Website:** [https://rugfreepump.com](https://rugfreepump.com)  
+**Official Technical Documentation:** [https://docs.rugfreepump.com](https://docs.rugfreepump.com)
 
-### 10.3 Technical File Structure
+### 11.3 Technical File Structure
 
 A separate document provides the platform's complete file and directory structure for technical reference and development-scope transparency.
 
 [View the RugFreePump Platform Technical File Structure](https://drive.google.com/file/d/1JKqLARs0BrB4tcUbefLVmMxYZUUbRnss/view?usp=sharing)
 
-### 10.4 Due-Diligence Scope
+### 11.4 Due-Diligence Scope
 
 Prospective partners are welcome to review the platform and request reasonable supporting information. Due diligence may include:
 
@@ -666,7 +684,7 @@ The existence of extensive technical documentation and Devnet testing should be 
 
 ---
 
-## 11. Strategic Partner Evaluation and Engagement Process
+## 12. Strategic Partner Evaluation and Engagement Process
 
 RugFreePump is seeking a strategic partner whose investment and practical contribution can best support the platform's next stage.
 
@@ -675,9 +693,8 @@ The founder intends to evaluate the complete value of the proposed partnership, 
 Relevant considerations include:
 
 - Proposed investment amount and timing.
-- Preferred investment instrument and economic terms.
-- Any ownership, participation, conversion, or distribution rights.
-- Governance, information, and oversight provisions.
+- Investment structure and commercial terms.
+- Investor rights and governance provisions, where applicable.
 - Practical strategic and operational support.
 - Access to relevant people, partners, and ecosystem networks.
 - Assistance with audit, legal, company formation, and professional services.
@@ -685,21 +702,29 @@ Relevant considerations include:
 - Alignment with the platform's product direction and long-term objectives.
 - The working relationship and long-term strategic fit.
 
-### Suggested engagement process
+### Investment Structure and Terms
+
+The proposed $200,000 SAFE investment with a $4 million post-money valuation cap and a corresponding future-token allocation is an initial proposal.
+
+RugFreePump welcomes prospective investors to present their preferred investment structures, commercial terms, token arrangements, and strategic partnership proposals for consideration.
+
+The founder is open to reviewing and discussing investor-proposed terms. Each proposal will be evaluated on its overall value, financial and ownership implications, strategic contribution, and alignment with the long-term direction of RugFreePump.
+
+Investor proposals are welcome and will be considered openly. No proposed structure or terms are automatically accepted. The final investment structure, terms, and decision to proceed will remain subject to the founder's evaluation, negotiation, and mutual agreement between the parties.
+
+### Suggested Engagement Process
 
 1. **Initial Review:** The prospective partner reviews this proposal, the pitch deck, the website, technical documentation, and demonstration materials.
 2. **Introductory Discussion:** The founder and prospective partner discuss the platform, its current status, the next-stage work, and areas where the partner may be able to contribute.
 3. **Technical and Business Due Diligence:** The parties review relevant technical, operational, commercial, and legal matters.
-4. **Proposal from the Prospective Partner:** The organization may outline the investment amount, preferred structure, proposed rights, strategic contribution, and any conditions it would consider appropriate.
+4. **Investment Terms:** The parties discuss the proposed investment or an alternative structure, conversion and token-allocation terms, investor rights, strategic contribution, and any conditions.
 5. **Joint Planning:** The parties discuss the work plan, budget, milestones, expenditure controls, and responsibilities.
 6. **Professional and Legal Review:** Qualified advisers assess the proposed structure and prepare or review the necessary documentation.
 7. **Final Agreement:** The parties proceed only if the investment terms, operational arrangements, and strategic relationship are mutually acceptable.
 
-The proposed investor return model is **5% perpetual participation** in eligible stakeholder distributions made available through NetProfitPDA, subject to the final binding agreement.
-
 ---
 
-## 12. Closing — Seeking the Right Strategic Partner
+## 13. Closing — Building the Next Stage of RugFreePump
 
 RugFreePump has been independently developed over approximately 19 months and has an existing technical foundation, including its Solana on-chain program, frontend, backend infrastructure, administrative dashboard, revenue operations tooling, and extensive public technical documentation.
 
@@ -707,21 +732,17 @@ The next stage is to build on that foundation through independent security revie
 
 The founder is seeking more than a financial backer. The objective is to find a strategic partner that can contribute capital, experience, professional guidance, operational support, industry relationships, and access to resources that can help turn the existing product into a sustainable business.
 
-The proposed investor return model is **5% perpetual participation** in eligible stakeholder distributions made available through NetProfitPDA, with distributions intended to follow a seven-day cycle, subject to the final binding agreement and the availability of eligible funds.
-
-RugFreePump is also open to mutually agreed arrangements for milestone-based funding, direct payment to approved service providers, agreed treasury controls, and transparent operating budgets.
-
-The founder intends to proceed with a strategic partnership where the investment proposal, practical contribution, alignment, and long-term fit are mutually acceptable.
+The proposed **$200,000 SAFE ($4 million post-money valuation cap)** with a proportional future-token side letter serves as our starting framework, and we welcome prospective partners to propose terms that best align with their strategic involvement. All funding tranches, direct vendor payments (including BVI incorporation and security audits), and multisig treasury controls will be finalized transparently in the definitive agreements.
 
 **The objective is to build together: combining an existing technical foundation with the capital, experience, professional support, and ecosystem relationships required to establish and grow RugFreePump.**
 
 ---
 
-**Official Website:** https://rugfreepump.com  
-**Official Documentation:** https://docs.rugfreepump.com
+**Official Website:** [https://rugfreepump.com](https://rugfreepump.com)  
+**Official Documentation:** [https://docs.rugfreepump.com](https://docs.rugfreepump.com)
 
-**Investor & Collaboration Enquiries:** collabs@rugfreepump.com  
-**Direct Founder Contact:** https://t.me/RFPfounder
+**Investor & Collaboration Enquiries:** [collabs@rugfreepump.com](mailto:collabs@rugfreepump.com)  
+**Direct Founder Contact:** [https://t.me/RFPfounder](https://t.me/RFPfounder)
 
 ---
 
