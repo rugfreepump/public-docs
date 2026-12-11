@@ -27,7 +27,7 @@
       },
       {
         "label": "Support",
-        "href": "https://discord.gg/REPLACE_WITH_INVITE"
+        "href": "https://t.me/rugfreepumpchat"
       }
     ],
     "primary": {
@@ -202,7 +202,7 @@
   },
   "footer": {
     "socials": {
-      "telegram": "https://t.me/RugFreePump",
+      "telegram": "https://t.me/rugfreepump",
       "x": "https://x.com/RugFreePump",
       "github": "https://github.com/rugfreepump"
     }
