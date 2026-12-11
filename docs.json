@@ -170,6 +170,17 @@
             ]
           }
         ]
+      },
+      {
+        "tab": "Enquiries",
+        "groups": [
+          {
+            "group": "Business & Investment Enquiries",
+            "pages": [
+              "enquiries/enquiries"
+            ]
+          }
+        ]
       }
     ]
   },
