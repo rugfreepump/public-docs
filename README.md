@@ -107,8 +107,8 @@ Developers can use the published Anchor IDL and generated TypeScript types to co
 
 | Artifact | Source |
 | --- | --- |
-| Anchor IDL | [rug_free_pump.json](./idl-and-types/rug_free_pump.json) |
-| TypeScript Types | [rug_free_pump.ts](./idl-and-types/rug_free_pump.ts) |
+| Anchor IDL | [rugfreepump.json](./idl-and-types/rugfreepump.json) |
+| TypeScript Types | [rugfreepump.ts](./idl-and-types/rugfreepump.ts) |
 
 These files are maintained in the repository's `idl-and-types/` directory.
 
